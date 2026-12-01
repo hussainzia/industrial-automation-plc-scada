@@ -49,7 +49,7 @@ def _start(coro_factory):
 
 
 def test_modbus_tcp_interop_with_pymodbus():
-    """Our server must answer a standard third-party client correctly."""
+    """The server in modbus_tcp.py must answer a standard third-party client correctly."""
     from pymodbus.client import ModbusTcpClient
     srv = mt.ModbusTCPServer()
     srv.registers[0:3] = [123, 456, 789]
