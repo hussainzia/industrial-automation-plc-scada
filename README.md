@@ -54,11 +54,9 @@ python3 modulation/modulation_demo.py    # regenerate the modulation plots
 python3 -m pytest tests                  # run the tests
 ```
 
-## Team
+## Author
 
-| Member | Responsibility |
-|--------|----------------|
-| Hussain Zia | Project lead, design, documentation, technical coordination, soldering |
+**Hussain Zia** ([@hussainzia](https://github.com/hussainzia))
 
 ## Acknowledgements
 
