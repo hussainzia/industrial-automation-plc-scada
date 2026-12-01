@@ -58,7 +58,11 @@ python3 -m pytest tests                  # run the tests
 
 | Member | Responsibility |
 |--------|----------------|
-| Hussain Zia | Project lead, design, documentation, technical coordination |
+| Hussain Zia | Project lead, design, documentation, technical coordination, soldering |
+
+## Acknowledgements
+
+- The notes, code and diagrams were developed with the help of Claude, an AI assistant by Anthropic. Commits are marked as co-authored.
 
 ## License
 
