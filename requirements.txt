@@ -2,4 +2,4 @@ flask>=2.0          # scada-demo web HMI
 numpy               # modulation plots
 matplotlib          # modulation plots
 pytest              # tests
-pymodbus>=3.6       # tests only: checks our Modbus server against a standard client
+pymodbus>=3.16.3       # tests only: checks our Modbus server against a standard client
