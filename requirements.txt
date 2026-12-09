@@ -1,4 +1,4 @@
-flask>=2.0          # scada-demo web HMI
+flask>=3.1.3          # scada-demo web HMI
 numpy               # modulation plots
 matplotlib          # modulation plots
 pytest              # tests
